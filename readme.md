@@ -51,3 +51,8 @@ composer frontline  doctrine/* symfony/console
 ```
 
 Make sure your composer.json file is in version control and all changes have been committed. This will overwrite your composer.json file.
+
+Supported Versions
+------------------
+
+Version **0.2** is supported. Version 0.1 has reached its end of support and receives no further fixes.
